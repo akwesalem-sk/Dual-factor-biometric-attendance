@@ -1,0 +1,7 @@
+photos/
+data/
+sheets/
+models/
+students.csv
+__pycache__/
+.pio/
