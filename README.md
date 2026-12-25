@@ -1,6 +1,3 @@
-It looks like you accidentally pasted the extra line at the bottom (`Once you've pushed README.md...`) and the trailing triple backticks (`````) into your `README.md`—and you're missing the teammates' credit bullet.
-
-Here is the clean, final version ready to copy and overwrite your entire `README.md`:
 
 ```markdown
 # Dual-Factor Biometric Attendance System
